@@ -1,0 +1,38 @@
+.navbar{
+    padding: 20px;
+    background: black;
+
+}
+
+.list-group{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    color:white
+}
+
+li{
+    cursor: pointer;
+}
+
+.favorites-dropdown {
+  position: absolute;
+  right: 20px;
+  background: black;
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid white;
+  width: 200px;
+}
+
+.fav-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.fav-item span {
+  cursor: pointer;
+  color: red;
+}

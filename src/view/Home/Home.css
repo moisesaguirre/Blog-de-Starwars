@@ -1,0 +1,72 @@
+.container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    margin: 0 auto;
+}
+
+.card {
+    width: 260px;
+    background: #111827;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    cursor: pointer;
+}
+
+
+
+.image {
+    width: 100%;
+    height: 300px;
+}
+
+.porfile {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+.name {
+    font-size: 16px;
+    color: #e5e7eb;
+    font-weight: bold;
+}
+
+
+.favorite {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fa5a15;
+    font-size: 18px;
+ }
+
+ .favorite i {
+  color: gray;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.favorite i.active {
+  color: red;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: inherit;
+}
